@@ -1,0 +1,12 @@
+[package]
+name = "sandbox_container"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+libc = "0.2"
+actix-web = "4"
+actix-cors = "0.6"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
